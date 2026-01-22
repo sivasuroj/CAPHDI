@@ -5,6 +5,7 @@
   "dependencies": {
     "@cap-js/hana": "^2",
     "@sap/cds": "^9",
+    "@sap/cds-common-content": "^3.1.0",
     "@sap/xssec": "^4",
     "express": "^4"
   },
@@ -19,7 +20,8 @@
   "cds": {
     "requires": {
       "[production]": {
-        "auth": "xsuaa"
+        "auth": "mocked",
+        "db": "hana"        
       }
     }
   }
